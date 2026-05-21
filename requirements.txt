@@ -1,0 +1,3 @@
+Flask
+whoosh
+PyPDF2
